@@ -7,4 +7,5 @@
 * **OneCall API** provides additional information like _feels like_, _dew point_ and _alerts_. Interesting?
 * Define **specific colors** for temperature values instead of only min/max values.
 * **Weather provider refactorization** to make adding different weather providers easy.
+    * Test 2.0 maps in OpenWeatherMap with a fallback to old 1.0 maps. 
 * **Custom weather icons**.
