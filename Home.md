@@ -9,3 +9,4 @@
 * ~~**Weather provider refactorization** to make adding different weather providers easy.~~
     * ~~Test 2.0 maps in OpenWeatherMap with a fallback to old 1.0 maps.~~ Requires OWM API 3.0.
 * **Custom weather icons**.
+* Use **several weather providers** to combine different data: UV from one and maps from another for example.
