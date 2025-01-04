@@ -1,0 +1,1 @@
+[Possible alternatives](https://github.com/public-apis/public-apis#weather)
